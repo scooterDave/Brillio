@@ -1,0 +1,101 @@
+{
+  "_note": "PLACEHOLDER DATA - invented to match the handout's schema because the real sample_listings.json was not provided. Replace this whole file with the real one; the loader accepts either a bare JSON array or an object with a 'listings' array.",
+  "listings": [
+    {
+      "id": "1001", "source": "MLS_A",
+      "address": "12 Oak St", "city": "Austin", "state": "TX", "zip": "78701",
+      "price": 450000, "bedrooms": 3, "bathrooms": 2.0, "sqft": 1600,
+      "latitude": 30.2672, "longitude": -97.7431,
+      "listedDate": "2026-11-20", "status": "active",
+      "description": "Charming bungalow with updated kitchen and large backyard."
+    },
+    {
+      "id": "1001", "source": "MLS_B",
+      "address": "880 Riverside Dr Apt 4", "city": "austin ", "state": "tx", "zip": "78704",
+      "price": 325000, "bedrooms": 2, "bathrooms": 1.0, "sqft": 950,
+      "latitude": 30.2500, "longitude": -97.7500,
+      "listedDate": "2026-10-02", "status": "active",
+      "description": "Condo near the river with pool access and covered parking."
+    },
+    {
+      "id": "1002", "source": "MLS_A",
+      "address": "455 Congress Ave", "city": "AUSTIN", "state": "TX", "zip": "78701",
+      "price": 899000, "bedrooms": 4, "bathrooms": 3.5, "sqft": 2800,
+      "latitude": 30.2680, "longitude": -97.7420,
+      "listedDate": "2026-12-01", "status": "pending",
+      "description": "Modern home downtown with rooftop deck, pool, and smart home features."
+    },
+    {
+      "id": "B-200", "source": "MLS_B",
+      "address": "77 Elm Street", "city": "Denver", "state": "CO", "zip": "80202",
+      "price": 510000, "bedrooms": 3, "bathrooms": 2.5, "sqft": 1850,
+      "latitude": 39.7392, "longitude": -104.9903,
+      "listedDate": "2026-11-28", "status": "active",
+      "description": "Townhouse with mountain views, garage, and finished basement."
+    },
+    {
+      "id": "B-201", "source": "MLS_B",
+      "address": "1500 Blake St #12", "city": "Denver", "state": "CO", "zip": "80202",
+      "price": 380000, "bedrooms": 1, "bathrooms": 1.0, "sqft": 780,
+      "latitude": 39.7500, "longitude": -104.9990,
+      "listedDate": "2026-08-15", "status": "sold",
+      "description": "Loft in LoDo with exposed brick and walkable to restaurants."
+    },
+    {
+      "id": "1003", "source": "MLS_A",
+      "address": "3 Pine Ct", "city": "Denver ", "state": "CO", "zip": "80210",
+      "price": 640000, "bedrooms": 4, "bathrooms": 3.0, "sqft": 2400,
+      "latitude": 39.6780, "longitude": -104.9600,
+      "listedDate": "2026-11-05", "status": "active",
+      "description": "Family home near parks with large backyard and new roof."
+    },
+    {
+      "id": "1004", "source": "MLS_A",
+      "address": "901 Lake Shore Dr Unit 22B", "city": "Chicago", "state": "IL", "zip": "60611",
+      "price": 720000, "bedrooms": 2, "bathrooms": 2.0, "sqft": 1400,
+      "latitude": 41.8990, "longitude": -87.6200,
+      "listedDate": "2026-09-10", "status": "active",
+      "description": "High-rise condo with lake views, doorman, and fitness center."
+    },
+    {
+      "id": "B-305", "source": "MLS_B",
+      "address": "2210 N Halsted", "city": "chicago", "state": "IL", "zip": "60614",
+      "price": 455000, "bedrooms": 3, "bathrooms": 2.0, "sqft": 1500,
+      "latitude": 41.9220, "longitude": -87.6490,
+      "listedDate": "2026-11-20", "status": "active",
+      "description": "Renovated two-flat unit with updated kitchen and backyard."
+    },
+    {
+      "id": "1005", "source": "MLS_A",
+      "address": "48 Maple Ave", "city": "Chicago", "state": "IL", "zip": "60618",
+      "price": 299000, "bedrooms": 2, "bathrooms": 1.5, "sqft": 1100,
+      "latitude": 41.9400, "longitude": -87.7000,
+      "listedDate": "2026-06-30", "status": "active",
+      "description": "Starter home with garage, fenced yard, and quiet street."
+    },
+    {
+      "id": "B-410", "source": "MLS_B",
+      "address": "5 Harbor View Rd", "city": "Seattle", "state": "WA", "zip": "98101",
+      "price": 1250000, "bedrooms": 5, "bathrooms": 4.0, "sqft": 3600,
+      "latitude": 47.6062, "longitude": -122.3321,
+      "listedDate": "2026-11-30", "status": "active",
+      "description": "Waterfront estate with private dock, pool, and guest suite."
+    },
+    {
+      "id": "B-411", "source": "MLS_B",
+      "address": "300 Pike St #805", "city": "Seattle", "state": "WA", "zip": "98101",
+      "price": 560000, "bedrooms": 2, "bathrooms": 2.0, "sqft": 1050,
+      "latitude": 47.6100, "longitude": -122.3400,
+      "listedDate": "2026-10-25", "status": "pending",
+      "description": "Downtown condo steps from the market with city views."
+    },
+    {
+      "id": "1006", "source": "MLS_A",
+      "address": "19 Cedar Ln", "city": "Seattle", "state": "WA", "zip": "98115",
+      "price": 610000, "bedrooms": 3, "bathrooms": 2.0, "sqft": 1700,
+      "latitude": 47.6800, "longitude": -122.3000,
+      "listedDate": "2026-07-12", "status": "sold",
+      "description": "Craftsman home with updated kitchen, garden, and detached garage."
+    }
+  ]
+}
